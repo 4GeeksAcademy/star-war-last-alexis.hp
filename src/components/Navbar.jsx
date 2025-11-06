@@ -18,11 +18,11 @@ export const Navbar = () => {
 			<nav className="navbar navbar-dark bg-dark">
 				<div className="d-flex w-100 justify-content=between">
 					<div>
-						<img style={{ width: "5vw", marginLeft: "15px" }} onClick={() => Navigate("/home")} src="/src/assets/img/star-wars-logo-22-788051021-removebg-preview.png" />
+						<img style={{ width: "5vw", marginLeft: "15px" }} onClick={() => Navigate("/")} src="/src/assets/img/star-wars-logo-22-788051021-removebg-preview.png" />
 					</div>
 					<div class="btn-group dropstart ms-auto me-3">
 						<button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
-							Dropstart
+							Favoritos
 						</button>
 						<ul class="dropdown-menu">
 							{store.favoritos.length === 0 ? (

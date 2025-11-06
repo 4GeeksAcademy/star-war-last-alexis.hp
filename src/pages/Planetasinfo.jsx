@@ -51,7 +51,7 @@ export const PlanetasInfo = () => {
 
                         <button
                             type="button"
-                            onClick={() => navigate("/home")}
+                            onClick={() => navigate("/")}
                             className="btn btn-primary btn-sm ms-3 mb-3"
                             style={{ width: "100px" }}
                         >

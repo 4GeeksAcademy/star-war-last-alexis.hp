@@ -50,7 +50,7 @@ export const VehiculosInfo = () => {
                         <p className="card-text" style={{fontSize: "22px" }}>Costo: {vehiculo.properties?.cost_in_credits}</p>
                         <button
                             type="button"
-                            onClick={() => navigate("/home")}
+                            onClick={() => navigate("/")}
                             className="btn btn-primary btn-sm mt-3"
                             style={{ width: "150px" }}
                         >

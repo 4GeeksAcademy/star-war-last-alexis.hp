@@ -28,7 +28,7 @@ export const router = createBrowserRouter(
       <Route path="/" element={<Layout />} errorElement={<h1>Not found!</h1>} >
 
         {/* Nested Routes: Defines sub-routes within the BaseHome component. */}
-        <Route path= "/Home" element={<Home />} />
+        <Route path= "/" element={<Home />} />
         <Route path="/demo" element={<Demo />} />
         <Route path="/Favorites" element={<Favorites />} />
         <Route path="/personaje/:id" element={<PersonajesInfo />} />

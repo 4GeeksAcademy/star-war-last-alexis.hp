@@ -45,7 +45,7 @@ export const PersonajesInfo = () => {
                         <p class="card-text" style={{fontSize: "25px"}}>Altura: {personaje.properties.height}cm</p>
                         <p class="card-text" style={{fontSize: "25px"}}>Color de piel: {personaje.properties.skin_color}</p>
                         <p class="card-text" style={{fontSize: "25px"}}>Genero: {personaje.properties.gender}</p>
-                        <button type="button" onClick={() => navigate("/home")} class="btn btn-primary btn-sm ms-3 mb-3" style={{width: "100px"}}>VOLVER ATRAS</button>
+                        <button type="button" onClick={() => navigate("/")} class="btn btn-primary btn-sm ms-3 mb-3" style={{width: "100px"}}>VOLVER ATRAS</button>
                     </div>
                 </div>
             )}
