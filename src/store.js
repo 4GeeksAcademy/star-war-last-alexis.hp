@@ -1,5 +1,5 @@
-export const initialStore=()=>{
-  return{
+export const initialStore = () => {
+  return {
     message: null,
     todos: [
       {
@@ -12,15 +12,16 @@ export const initialStore=()=>{
         title: "Do my homework",
         background: null,
       }
-    ]
+    ],
+    favoritos: [],
   }
 }
 
 export default function storeReducer(store, action = {}) {
-  switch(action.type){
+  switch (action.type) {
     case 'add_task':
 
-      const { id,  color } = action.payload
+      const { id, color } = action.payload
 
       return {
         ...store,
@@ -28,5 +29,21 @@ export default function storeReducer(store, action = {}) {
       };
     default:
       throw Error('Unknown action.');
-  }    
+
+    case 'add_favorito':
+      if (store.favoritos.some(fav => fav.name === action.payload.name)) {
+        return store; // no cambia nada
+      }
+
+      return {
+        ...store,
+        favoritos: [...store.favoritos, action.payload]
+      };
+    case "remove_favorito":
+      return {
+        ...store,
+        favoritos: store.favoritos.filter(fav => fav.name !== action.payload.name)
+      };
+
+  }
 }

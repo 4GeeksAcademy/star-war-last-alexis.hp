@@ -9,6 +9,12 @@ import { Layout } from "./pages/Layout";
 import { Home } from "./pages/Home";
 import { Single } from "./pages/Single";
 import { Demo } from "./pages/Demo";
+import { Favorites } from "./pages/Favorites";
+import { PersonajesInfo } from "./pages/personajesinfo";
+import { PlanetasInfo } from "./pages/Planetasinfo";
+import { VehiculosInfo } from "./pages/Vehiculosinfo";
+
+
 
 export const router = createBrowserRouter(
     createRoutesFromElements(
@@ -22,9 +28,12 @@ export const router = createBrowserRouter(
       <Route path="/" element={<Layout />} errorElement={<h1>Not found!</h1>} >
 
         {/* Nested Routes: Defines sub-routes within the BaseHome component. */}
-        <Route path= "/" element={<Home />} />
-        <Route path="/single/:theId" element={ <Single />} />  {/* Dynamic route for single items */}
+        <Route path= "/Home" element={<Home />} />
         <Route path="/demo" element={<Demo />} />
+        <Route path="/Favorites" element={<Favorites />} />
+        <Route path="/personaje/:id" element={<PersonajesInfo />} />
+        <Route path="/planeta/:id" element={<PlanetasInfo />} />
+        <Route path="/vehiculo/:id" element={<VehiculosInfo />} />
       </Route>
     )
 );
